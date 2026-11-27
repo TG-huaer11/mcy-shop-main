@@ -1,0 +1,483 @@
+{{ include ("Index/Header.html") }}
+
+{% set items = items() %}
+{% set raw_cid = app.request.get('cid') %}
+{% if raw_cid is null or raw_cid == '' %}
+    {% set current_cid = '0' %}
+{% else %}
+    {% set current_cid = raw_cid ~ '' %}
+{% endif %}
+
+{# 电脑端：递归分类 #}
+{% macro cat_tree(nodes, current_cid) %}
+    {% for c in nodes %}
+        {% set cid = c.id ~ '' %}
+        {% set is_active = (current_cid == cid) %}
+        {% if c.children is defined and c.children|length > 0 %}
+            <div class="tgks-cat-group">
+                <div class="tgks-cat-parent">
+                    <span>{{ c.name }}</span>
+                </div>
+                <div class="tgks-cat-children">
+                    {{ _self.cat_tree(c.children, current_cid) }}
+                </div>
+            </div>
+        {% else %}
+            <a href="/?cid={{ c.id }}"
+               class="tgks-cat-item {{ is_active ? 'active' : '' }}"
+               {% if is_active %}style="background:linear-gradient(135deg,#5b21b6,#7c3aed)!important;color:#fff!important;font-weight:700!important;border-radius:8px!important;"{% endif %}>
+                <span {% if is_active %}style="color:#fff!important;"{% endif %}>{{ c.name }}</span>
+            </a>
+        {% endif %}
+    {% endfor %}
+{% endmacro %}
+
+<style>
+/* ===== 全站禁止横向滚动 ===== */
+html, body {
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+  touch-action: manipulation;
+  -ms-touch-action: manipulation;
+}
+#page-container,
+#main-container,
+.tgks-main,
+.tgks-layout,
+.tgks-content,
+.tgks-list,
+.tgks-list-item,
+.tgks-m-cats,
+.tgks-notice,
+.tgks-qlinks {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+.tgks-main {
+  overflow-x: hidden !important;
+  width: 100% !important;
+}
+
+/* ===== 快捷入口（公告上方） ===== */
+.tgks-qlinks {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+  width: 100%;
+}
+.tgks-qlinks a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12px 8px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #e8eaef;
+  color: #1f2937;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 1px 3px rgba(0,0,0,.04);
+  transition: all .2s ease;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.tgks-qlinks a:hover {
+  background: linear-gradient(135deg, #5b21b6, #7c3aed);
+  color: #fff !important;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(91, 33, 182, 0.3);
+  transform: translateY(-1px);
+}
+html.theme-dark .tgks-qlinks a {
+  background: #141a2a;
+  border-color: #243049;
+  color: #e5e7eb;
+}
+html.theme-dark .tgks-qlinks a:hover {
+  background: linear-gradient(135deg, #5b21b6, #7c3aed);
+  color: #fff !important;
+}
+
+/* 公告 */
+.tgks-notice {
+  background: #fff;
+  border: 1px solid #e8eaef;
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  width: 100%;
+}
+.tgks-notice-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #5b6cff;
+  margin-bottom: 8px;
+}
+.tgks-notice-body {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #4b5563;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+html.theme-dark .tgks-notice {
+  background: #141a2a;
+  border-color: #243049;
+}
+html.theme-dark .tgks-notice-body {
+  color: #c7d0e0;
+}
+
+/* ===== 商品名称：电脑端最多两行完整显示 ===== */
+.tgks-list-title,
+.tgks-list-title span,
+.tgks-list-title * {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 1.45 !important;
+  color: #1f2937 !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  display: -webkit-box !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 2 !important;
+  white-space: normal !important;
+  text-overflow: ellipsis !important;
+  word-break: break-word !important;
+}
+html.theme-dark .tgks-list-title,
+html.theme-dark .tgks-list-title span,
+html.theme-dark .tgks-list-title * {
+  color: #e5e7eb !important;
+}
+
+/* 电脑端选中 */
+.tgks-cat-item.active,
+.tgks-cat-nav a.active,
+a.tgks-cat-item.active,
+aside.tgks-sidebar a.tgks-cat-item.active {
+  background: linear-gradient(135deg, #5b21b6, #7c3aed) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(91, 33, 182, 0.4) !important;
+}
+.tgks-cat-item.active span,
+.tgks-cat-nav a.active span {
+  color: #ffffff !important;
+}
+
+/* 手机分类选中 */
+nav.tgks-m-cats a.is-on,
+nav.tgks-m-cats a.active,
+.tgks-m-cats a.is-on,
+.tgks-m-cats a.active {
+  background: linear-gradient(135deg, #5b21b6, #7c3aed) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  box-shadow: 0 2px 10px rgba(91, 33, 182, 0.45) !important;
+}
+
+@media (max-width: 991px) {
+  aside.tgks-sidebar { display: none !important; }
+
+  .tgks-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  .tgks-content { width: 100% !important; }
+
+  .tgks-main {
+    padding: 10px 12px 40px !important;
+    width: 100% !important;
+  }
+
+  .tgks-qlinks {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .tgks-qlinks a {
+    font-size: 12px;
+    padding: 10px 6px;
+  }
+
+  .tgks-m-cats {
+    display: flex !important;
+    align-items: center;
+    gap: 8px;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 0 8px 0 !important;
+    padding: 6px !important;
+    background: #fff !important;
+    border: 1px solid #e8eaef !important;
+    border-radius: 12px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    position: static !important;
+  }
+  .tgks-m-cats::-webkit-scrollbar { display: none; }
+
+  .tgks-m-cats a {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    padding: 8px 14px !important;
+    border-radius: 999px !important;
+    text-decoration: none !important;
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+    color: #374151 !important;
+    background: #f3f4f6 !important;
+    border: none !important;
+    font-weight: 500 !important;
+  }
+
+  .tgks-m-cats a.is-on,
+  .tgks-m-cats a.active {
+    background: linear-gradient(135deg, #5b21b6, #7c3aed) !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    box-shadow: 0 2px 10px rgba(91, 33, 182, 0.45) !important;
+  }
+
+  .tgks-list { width: 100% !important; }
+  .tgks-list-item {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 10px 12px !important;
+    gap: 10px !important;
+    overflow: hidden !important;
+  }
+  .tgks-list-icon {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    max-width: 36px !important;
+    flex: 0 0 36px !important;
+  }
+  .tgks-list-body {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+  }
+  /* 手机端商品名单行省略 */
+  .tgks-list-title,
+  .tgks-list-title span,
+  .tgks-list-title * {
+    display: block !important;
+    -webkit-line-clamp: unset !important;
+    white-space: nowrap !important;
+    text-overflow: ellipsis !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    line-height: 1.45 !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+  }
+  .tgks-list-price {
+    flex: 0 0 auto !important;
+    font-size: 15px !important;
+    padding-left: 4px !important;
+  }
+
+  .tgks-page-head { margin-bottom: 8px !important; }
+  .tgks-h1 { font-size: 18px !important; }
+  .tgks-sub, .tgks-breadcrumb { display: none !important; }
+
+  .tgks-notice {
+    padding: 10px 12px !important;
+    margin-bottom: 10px !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .tgks-qlinks {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .tgks-m-cats { display: none !important; }
+}
+</style>
+
+<main class="tgks-main">
+    {# ===== 快捷入口（公告上方） ===== #}
+    {% set qlinks = quick_links() %}
+    {% if qlinks is not empty %}
+    <nav class="tgks-qlinks" aria-label="快捷入口">
+      {% for link in qlinks %}
+        <a href="{{ link.url }}" target="{{ link.target }}" rel="noopener noreferrer">{{ link.text }}</a>
+      {% endfor %}
+    </nav>
+    {% endif %}
+
+    {% if keywords is empty and site.notice is defined and site.notice %}
+        <div class="tgks-notice">
+            <div class="tgks-notice-title">
+                <span>📢</span>
+                <span>{{ i18n('公告') }}</span>
+            </div>
+            <div class="tgks-notice-body">
+                {{ i18n(site.notice)|raw }}
+            </div>
+        </div>
+    {% endif %}
+
+    {# ===== 手机横向分类 ===== #}
+    <nav class="tgks-m-cats" aria-label="分类">
+        {% set home_on = (current_cid == '0') %}
+        <a href="/"
+           class="{{ home_on ? 'is-on' : '' }}"
+           {% if home_on %}style="background:linear-gradient(135deg,#5b21b6,#7c3aed)!important;color:#fff!important;font-weight:700!important;"{% endif %}>
+            推荐
+        </a>
+        {% if category is defined and category|length > 0 %}
+            {% for c in category %}
+                {% if c.children is defined and c.children|length > 0 %}
+                    {% for child in c.children %}
+                        {% set child_id = child.id ~ '' %}
+                        {% set on = (current_cid == child_id) %}
+                        <a href="/?cid={{ child.id }}"
+                           class="{{ on ? 'is-on' : '' }}"
+                           {% if on %}style="background:linear-gradient(135deg,#5b21b6,#7c3aed)!important;color:#fff!important;font-weight:700!important;"{% endif %}>
+                            {{ child.name }}
+                        </a>
+                    {% endfor %}
+                {% else %}
+                    {% set cid = c.id ~ '' %}
+                    {% set on = (current_cid == cid) %}
+                    <a href="/?cid={{ c.id }}"
+                       class="{{ on ? 'is-on' : '' }}"
+                       {% if on %}style="background:linear-gradient(135deg,#5b21b6,#7c3aed)!important;color:#fff!important;font-weight:700!important;"{% endif %}>
+                        {{ c.name }}
+                    </a>
+                {% endif %}
+            {% endfor %}
+        {% endif %}
+    </nav>
+
+    <div class="tgks-layout">
+        <aside class="tgks-sidebar">
+            <div class="tgks-side-title">CATALOG</div>
+            <nav class="tgks-cat-nav">
+                {% set home_on = (current_cid == '0') %}
+                <a href="/"
+                   class="tgks-cat-item {{ home_on ? 'active' : '' }}"
+                   {% if home_on %}style="background:linear-gradient(135deg,#5b21b6,#7c3aed)!important;color:#fff!important;font-weight:700!important;border-radius:8px!important;"{% endif %}>
+                    <span {% if home_on %}style="color:#fff!important;"{% endif %}>推荐</span>
+                </a>
+                {% if category is defined and category|length > 0 %}
+                    {{ _self.cat_tree(category, current_cid) }}
+                {% endif %}
+            </nav>
+        </aside>
+
+        <section class="tgks-content">
+            <div class="tgks-page-head">
+                <div class="tgks-breadcrumb">
+                    Shop ·
+                    {% if keywords %}
+                        {{ i18n('搜索') }}：{{ keywords }}
+                    {% else %}
+                        推荐
+                    {% endif %}
+                </div>
+                <h1 class="tgks-h1">
+                    {% if keywords %}
+                        {{ i18n('搜索结果') }}
+                    {% else %}
+                        推荐
+                    {% endif %}
+                </h1>
+                <p class="tgks-sub">花儿 @huaer11</p>
+            </div>
+
+            {% if items is empty %}
+                <div class="tgks-empty">
+                    <div class="tgks-empty-icon">):</div>
+                    <div>{{ i18n('没有找到你想要的商品')|raw }}</div>
+                </div>
+            {% else %}
+                <div class="tgks-list" id="tgks-product-list">
+                    {% for m in items %}
+                        <a href="/item?id={{ m.id }}"
+                           class="tgks-list-item {{ m.stock <= 0 ? 'is-soldout' : '' }}">
+                            <img class="tgks-list-icon" src="{{ m.thumb_url }}" alt="">
+                            <div class="tgks-list-body">
+                                <div class="tgks-list-title">{{ m.name|e }}</div>
+                                <div class="tgks-list-meta">
+                                    <span>{{ i18n('库存') }} {{ m.stock }}</span>
+                                    <span>{{ i18n('已售') }} {{ m.sold }}</span>
+                                </div>
+                            </div>
+                            <div class="tgks-list-price">{{ ccy() }}{{ m.sku[0].price }}</div>
+                        </a>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        </section>
+    </div>
+</main>
+
+<script>
+(function () {
+  function paintActiveCat() {
+    var params = new URLSearchParams(window.location.search);
+    var cid = params.get('cid');
+    if (cid === null || cid === '' || cid === undefined) cid = '0';
+    cid = String(cid);
+
+    var links = document.querySelectorAll('.tgks-m-cats a, .tgks-cat-nav a.tgks-cat-item');
+    links.forEach(function (a) {
+      var href = a.getAttribute('href') || '';
+      var aCid = '0';
+      var m = href.match(/[?&]cid=(\d+)/);
+      if (m) aCid = m[1];
+      else if (href === '/' || (href.indexOf('/?') === 0 && href.indexOf('cid=') === -1)) aCid = '0';
+
+      if (aCid === cid) {
+        a.classList.add('is-on', 'active');
+        a.style.setProperty('background', 'linear-gradient(135deg, #5b21b6, #7c3aed)', 'important');
+        a.style.setProperty('color', '#ffffff', 'important');
+        a.style.setProperty('font-weight', '700', 'important');
+        a.style.setProperty('box-shadow', '0 2px 10px rgba(91,33,182,0.45)', 'important');
+        var span = a.querySelector('span');
+        if (span) span.style.setProperty('color', '#ffffff', 'important');
+      } else {
+        a.classList.remove('is-on', 'active');
+        a.style.removeProperty('background');
+        a.style.removeProperty('color');
+        a.style.removeProperty('font-weight');
+        a.style.removeProperty('box-shadow');
+        var span2 = a.querySelector('span');
+        if (span2) span2.style.removeProperty('color');
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', paintActiveCat);
+  } else {
+    paintActiveCat();
+  }
+  window.addEventListener('load', paintActiveCat);
+})();
+</script>
+
+{{ include ("Index/Footer.html") }}

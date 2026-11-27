@@ -1,0 +1,184 @@
+[2026-10-27 13:10:07]:开始检查更新..
+[2026-10-27 13:10:07]:检查到新版本：5.0.36，开始下载..
+[2026-10-27 13:10:08]:下载完成，开始解压：/www/wwwroot/mcy-shop-main/runtime/update/5.0.36.zip -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36
+[2026-10-27 13:10:08]:解压完成，开始升级..
+[2026-10-27 13:10:08]:开始升级[5.0.35]主程序文件..
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Plugin/Theme.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/kernel/Plugin/Theme.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Plugin/Theme.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Plugin/Install.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/kernel/Plugin/Install.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Plugin/Install.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Plugin/Plugin.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/kernel/Plugin/Plugin.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Plugin/Plugin.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Util/Str.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/kernel/Util/Str.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Util/Str.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Util/Zip.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/kernel/Util/Zip.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Util/Zip.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Context/Abstract/Request.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/kernel/Context/Abstract/Request.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Context/Abstract/Request.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Context/CLI/Request.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/kernel/Context/CLI/Request.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Context/CLI/Request.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Waf/Firewall.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/kernel/Waf/Firewall.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Waf/Firewall.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Database/Exception/Resolver.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/kernel/Database/Exception/Resolver.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/kernel/Database/Exception/Resolver.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/Index.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/User/Personal.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/User/Personal.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/User/Personal.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Config/Config.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Config/Config.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Config/Config.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Level.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/User/Level.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Level.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/User.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/User/User.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/User.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Personal.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/User/Personal.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Personal.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Repertory/Item.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Repertory/Item.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Repertory/Item.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Auth.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Auth.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Auth.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Trade/Order.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Trade/Order.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Trade/Order.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Plugin/Config.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Plugin/Config.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Plugin/Config.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Index/Item.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Index/Item.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Index/Item.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Pay/PayManager.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Pay/PayManager.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Pay/PayManager.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Report/Order.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Report/Order.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Report/Order.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/ItemSku.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Shop/ItemSku.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/ItemSku.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/Item.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Shop/Item.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/Item.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/Supply.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Shop/Supply.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/Supply.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/ItemSkuWholesale.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Shop/ItemSkuWholesale.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/ItemSkuWholesale.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/ItemSkuWholesaleUser.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Shop/ItemSkuWholesaleUser.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/ItemSkuWholesaleUser.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/ItemSkuWholesaleLevel.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Shop/ItemSkuWholesaleLevel.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/ItemSkuWholesaleLevel.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/SupplyOrder.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Shop/SupplyOrder.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/SupplyOrder.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/Category.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/User/API/Shop/Category.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/Shop/Category.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Config/Config.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/Config/Config.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Config/Config.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Store/Node.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/Store/Node.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Store/Node.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Store/Notice.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/Store/Notice.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Store/Notice.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Store/Developer.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/Store/Developer.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Store/Developer.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Store/Version.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/Store/Version.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Store/Version.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/User/Identity.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/User/Identity.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/User/Identity.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/User/User.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/User/User.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/User/User.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/User/BankCard.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/User/BankCard.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/User/BankCard.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Manage/Role.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/Manage/Role.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Manage/Role.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Manage/Manage.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/Manage/Manage.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Manage/Manage.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Pay/Pay.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Controller/Admin/API/Pay/Pay.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Controller/Admin/API/Pay/Pay.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Item.html -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/View/User/Index/Item.html 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Item.html 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/View/Helper.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/View/Helper.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/View/Helper.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Model/Manage.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Model/Manage.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Model/Manage.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Interceptor/PostDecrypt.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Interceptor/PostDecrypt.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Interceptor/PostDecrypt.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Interceptor/Admin.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Interceptor/Admin.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Interceptor/Admin.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Store/Bind/Developer.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/Store/Bind/Developer.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Store/Bind/Developer.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Item.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bind/Item.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Item.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Level.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bind/Level.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Level.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Bill.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bind/Bill.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Bill.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Auth.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bind/Auth.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Auth.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bind/Order.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/BankCard.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bind/BankCard.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/BankCard.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Site.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bind/Site.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Site.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/PayOrder.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bind/PayOrder.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/PayOrder.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/OrderReport.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bind/OrderReport.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/OrderReport.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bill.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/User/Bill.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/User/Bill.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/RepertoryItem.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/Common/Bind/RepertoryItem.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/RepertoryItem.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/Query.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/Common/Bind/Query.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/Query.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/Image.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/Common/Bind/Image.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/Image.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/RepertoryOrder.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/Common/Bind/RepertoryOrder.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/RepertoryOrder.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/SmsCaptcha.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/Common/Bind/SmsCaptcha.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/SmsCaptcha.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/Code.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/Common/Bind/Code.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/Code.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/Captcha.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Service/Common/Bind/Captcha.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Service/Common/Bind/Captcha.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/ItemSku.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/User/ItemSku.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/ItemSku.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Security.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/User/Security.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Security.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Transfer.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/User/Transfer.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Transfer.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/ItemSkuWholesale.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/User/ItemSkuWholesale.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/ItemSkuWholesale.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Pay.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/User/Pay.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Pay.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Recharge.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/User/Recharge.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Recharge.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Withdraw.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/User/Withdraw.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/User/Withdraw.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/Supply/OrderReport.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/Supply/OrderReport.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/Supply/OrderReport.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/Common.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/Common.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/Common.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/Admin/OrderReport.php -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/app/Validator/Admin/OrderReport.php 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/app/Validator/Admin/OrderReport.php 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/format.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/common/js/format.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/format.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/component/table.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/common/js/component/table.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/component/table.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/component/form.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/common/js/component/form.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/component/form.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/util.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/common/js/util.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/util.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/base.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/common/js/base.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/common/js/base.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/js/pay.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/user/js/pay.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/js/pay.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/js/index.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/user/js/index.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/js/index.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/js/user.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/user/js/user.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/js/user.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/js/widget.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/user/js/widget.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/js/widget.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/report/order.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/user/controller/report/order.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/report/order.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/shop/order.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/user/controller/shop/order.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/shop/order.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/shop/supply.order.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/user/controller/shop/supply.order.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/shop/supply.order.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/repertory/order.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/user/controller/repertory/order.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/repertory/order.js 升级成功
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/repertory/order.report.js -> /www/wwwroot/mcy-shop-main/runtime/update/5.0.36/backup/assets/user/controller/repertory/order.report.js 已备份
+[2026-10-27 13:10:08]:/www/wwwroot/mcy-shop-main/assets/user/controller/repertory/order.report.js 升级成功
+[2026-10-27 13:10:08]:版本已从[5.0.35]升级到[5.0.36]
+[2026-10-27 13:10:08]:开始清理缓存..
+[2026-10-27 13:10:08]:版本已升级完成
