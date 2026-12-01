@@ -793,7 +793,7 @@ class Order implements \App\Service\User\Order
         if (!$orderItem) {
             return;
         }
-        (($orderItem->status == 0 || $orderItem->status == 2) && $status == 1) && ($orderItem->status = 1);
+        (($orderItem->status == 0 || $orderItem->status == 2 || $orderItem->status == 6) && $status == 1) && ($orderItem->status = 1);
         $treasure && $orderItem->treasure = Firewall::inst()->xssKiller($treasure);
         $orderItem->save();
     }
