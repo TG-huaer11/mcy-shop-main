@@ -1,0 +1,123 @@
+[2026-07-06 01:49:10]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Security.php:83 邮箱绑定未开启
+[2026-07-11 00:08:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Security.php:83 邮箱绑定未开启
+[2026-07-12 02:50:07]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Security.php:83 邮箱绑定未开启
+[2026-07-12 02:50:07]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Security.php:83 邮箱绑定未开启
+[2026-07-12 02:50:08]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Security.php:83 邮箱绑定未开启
+[2026-07-12 02:50:09]:/www/wwwroot/mcy-shop-main/app/Controller/User/API/User/Security.php:83 邮箱绑定未开启
+[2026-09-02 01:12:31]:/www/wwwroot/mcy-shop-main/app/Controller/User/Base.php:89 App\Controller\User\Base::theme(): Argument #3 ($title) must be of type ?string, array given, called in /www/wwwroot/mcy-shop-main/app/Controller/User/Index.php on line 94
+[2026-09-02 01:12:37]:/www/wwwroot/mcy-shop-main/app/Controller/User/Base.php:89 App\Controller\User\Base::theme(): Argument #3 ($title) must be of type ?string, array given, called in /www/wwwroot/mcy-shop-main/app/Controller/User/Index.php on line 94
+[2026-09-02 01:12:41]:/www/wwwroot/mcy-shop-main/app/Controller/User/Base.php:89 App\Controller\User\Base::theme(): Argument #3 ($title) must be of type ?string, array given, called in /www/wwwroot/mcy-shop-main/app/Controller/User/Index.php on line 94
+[2026-09-02 01:12:48]:/www/wwwroot/mcy-shop-main/app/Controller/User/Base.php:89 App\Controller\User\Base::theme(): Argument #3 ($title) must be of type ?string, array given, called in /www/wwwroot/mcy-shop-main/app/Controller/User/Index.php on line 94
+[2026-09-02 01:13:57]:/www/wwwroot/mcy-shop-main/app/Controller/User/Base.php:89 App\Controller\User\Base::theme(): Argument #3 ($title) must be of type ?string, array given, called in /www/wwwroot/mcy-shop-main/app/Controller/User/Index.php on line 94
+[2026-09-25 00:04:26]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-09-25 00:04:38]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-09-26 19:31:19]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-09-26 19:31:23]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-09-26 19:31:57]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-09-27 07:05:39]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-09-27 07:05:54]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-09-28 11:50:21]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-09-28 11:50:33]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 11:27:42]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 11:27:47]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 11:27:51]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 11:28:07]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 11:28:13]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 11:28:53]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 11:29:15]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 11:29:31]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 11:29:47]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 18:34:02]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 18:34:31]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 18:35:22]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 19:03:13]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 19:03:28]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 19:43:51]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-02 19:52:27]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-03 00:01:01]:/www/wwwroot/mcy-shop-main/app/Controller/User/Index.php:145 Call to undefined method App\Service\User\Bind\Order::getOrderByContact()
+[2026-10-03 00:07:22]:/www/wwwroot/mcy-shop-main/vendor/hyperf/database/src/Connection.php:1064 SQLSTATE[42S22]: Column not found: 1054 Unknown column 'contact' in 'where clause' (SQL: select * from `acg_order` where `contact` = 4534634 and `client_id` = 7e1527874c7bf7da4823b38866590188 order by `id` desc limit 1)
+[2026-10-03 00:07:27]:/www/wwwroot/mcy-shop-main/vendor/hyperf/database/src/Connection.php:1064 SQLSTATE[42S22]: Column not found: 1054 Unknown column 'contact' in 'where clause' (SQL: select * from `acg_order` where `contact` = 4534634 and `client_id` = 7e1527874c7bf7da4823b38866590188 order by `id` desc limit 1)
+[2026-10-03 00:07:57]:/www/wwwroot/mcy-shop-main/vendor/hyperf/database/src/Connection.php:1064 SQLSTATE[42S22]: Column not found: 1054 Unknown column 'contact' in 'where clause' (SQL: select * from `acg_order` where `contact` = 4534634 and `client_id` = 7e1527874c7bf7da4823b38866590188 order by `id` desc limit 1)
+[2026-10-03 00:08:14]:/www/wwwroot/mcy-shop-main/vendor/hyperf/database/src/Connection.php:1064 SQLSTATE[42S22]: Column not found: 1054 Unknown column 'contact' in 'where clause' (SQL: select * from `acg_order` where `contact` = 43635636 and `client_id` = 7e1527874c7bf7da4823b38866590188 order by `id` desc limit 1)
+[2026-10-10 14:31:05]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-10 14:33:30]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-10 20:25:07]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-10 20:25:09]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-10 22:25:36]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-10 22:27:37]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-12 03:32:17]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-12 04:22:01]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-12 18:04:03]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-12 18:04:53]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-13 03:23:32]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-13 05:46:01]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-13 05:47:03]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-25 00:31:42]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-25 19:13:59]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-25 19:14:03]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-25 19:14:18]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-25 19:14:22]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-25 19:25:59]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-27 15:02:16]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-30 01:57:37]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Home.html:3 An exception has been thrown during the rendering of a template ("App\Service\User\Bind\Item::list(): Argument #2 ($categoryId) must be of type ?int, array given, called in /www/wwwroot/mcy-shop-main/app/View/User/Helper.php on line 111").
+[2026-10-30 02:39:09]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-30 02:39:15]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-30 02:40:08]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-10-30 02:40:50]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:43:08]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:44:02]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:44:10]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:45:02]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:45:10]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:45:17]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:45:35]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:46:40]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:46:49]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:46:52]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:50:06]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:50:09]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:50:10]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:50:11]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:50:12]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:50:13]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:50:14]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:50:15]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:51:09]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-04 19:51:16]:/www/wwwroot/mcy-shop-main/kernel/Cache/Cache.php:47 Typed property Kernel\Cache\Cache::$table must not be accessed before initialization
+[2026-11-26 20:38:11]:发货失败(已脱敏)：订单=261126673251213813669405 原文=+2348026598170|https://miha.uk/tgapi/YmTzmcJhHsm2Efbt/3e41b883-cddb-45cd-8206-4c32ffcbdb4a/GetHTML
+[2026-11-26 21:25:22]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-26 21:25:25]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-26 21:26:37]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-26 21:26:41]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-26 21:33:42]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-26 21:34:45]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-26 21:35:23]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-26 21:35:32]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-26 21:35:32]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-26 21:35:35]:/www/wwwroot/mcy-shop-main/app/Service/User/Bind/Order.php:746 syntax error, unexpected token "try"
+[2026-11-28 05:23:31]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Home.html:3 An exception has been thrown during the rendering of a template ("App\Service\User\Bind\Item::list(): Argument #2 ($categoryId) must be of type ?int, array given, called in /www/wwwroot/mcy-shop-main/app/View/User/Helper.php on line 112").
+[2026-11-28 05:23:40]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Home.html:3 An exception has been thrown during the rendering of a template ("App\Service\User\Bind\Item::list(): Argument #2 ($categoryId) must be of type ?int, array given, called in /www/wwwroot/mcy-shop-main/app/View/User/Helper.php on line 112").
+[2026-11-28 05:23:43]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Home.html:3 An exception has been thrown during the rendering of a template ("App\Service\User\Bind\Item::list(): Argument #2 ($categoryId) must be of type ?int, array given, called in /www/wwwroot/mcy-shop-main/app/View/User/Helper.php on line 112").
+[2026-11-28 05:23:46]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Home.html:3 An exception has been thrown during the rendering of a template ("App\Service\User\Bind\Item::list(): Argument #2 ($categoryId) must be of type ?int, array given, called in /www/wwwroot/mcy-shop-main/app/View/User/Helper.php on line 112").
+[2026-11-28 05:23:47]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Home.html:3 An exception has been thrown during the rendering of a template ("App\Service\User\Bind\Item::list(): Argument #2 ($categoryId) must be of type ?int, array given, called in /www/wwwroot/mcy-shop-main/app/View/User/Helper.php on line 112").
+[2026-11-28 05:23:55]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Home.html:3 An exception has been thrown during the rendering of a template ("App\Service\User\Bind\Item::list(): Argument #2 ($categoryId) must be of type ?int, array given, called in /www/wwwroot/mcy-shop-main/app/View/User/Helper.php on line 112").
+[2026-11-28 05:24:15]:/www/wwwroot/mcy-shop-main/app/View/User/Index/Home.html:3 An exception has been thrown during the rendering of a template ("App\Service\User\Bind\Item::list(): Argument #4 ($keywords) must be of type ?string, array given, called in /www/wwwroot/mcy-shop-main/app/View/User/Helper.php on line 112").
+[2026-11-30 02:41:46]:发货失败(已脱敏)：订单=261130754133847229592804 原文=发货失败，请直接申请售后，失败原因：连接失败#1：cURL error 28: Operation timed out after 10002 milliseconds with 0 bytes received (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://tghao.uk/shared/commodity/trade
+[2026-11-30 23:02:04]:发货失败(已脱敏)：订单=261130001197799643389964 原文=发货失败，请直接申请售后，失败原因：连接失败#1：余额不足
+[2026-12-01 11:15:08]:发货失败(已脱敏)：订单=261201664778412939155857 原文=发货失败，请直接申请售后，失败原因：连接失败#1：cURL error 28: Operation timed out after 10002 milliseconds with 0 bytes received (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://tghao.uk/shared/commodity/trade
+[2026-12-04 18:43:23]:发货失败(已脱敏)：订单=261204586446411760239561 原文=发货失败，请直接申请售后，失败原因：连接失败#1：余额不足
+[2026-12-05 21:56:44]:发货失败(已脱敏)：订单=261205980568115624575814 原文=发货失败，请直接申请售后，失败原因：连接失败#1：余额不足
+[2026-12-06 13:16:55]:发货失败(已脱敏)：订单=261206092887493148199234 原文=发货失败，请直接申请售后，失败原因：连接失败#1：余额不足
+[2026-12-08 15:40:37]:发货失败(已脱敏)：订单=261208975325407019832364 原文=发货失败，请直接申请售后，失败原因：连接失败#1：cURL error 28: Operation timed out after 10002 milliseconds with 0 bytes received (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://tghao.uk/shared/commodity/trade
+[2026-12-09 14:39:30]:发货失败(已脱敏)：订单=261209088554336884262975 原文=发货失败，请直接申请售后，失败原因：余额不足
+[2026-12-09 14:55:13]:发货失败(已脱敏)：订单=261209850794556005910347 原文=发货失败，请直接申请售后，失败原因：余额不足
+[2026-12-09 15:13:00]:发货失败(已脱敏)：订单=261209575157428876601970 原文=发货失败，请直接申请售后，失败原因：余额不足
+[2026-12-09 15:13:34]:发货失败(已脱敏)：订单=261209713468619661165483 原文=发货失败，请直接申请售后，失败原因：余额不足
+[2026-12-10 09:18:25]:/www/wwwroot/mcy-shop-main/vendor/hyperf/database/src/Query/Builder.php:3062 The value of column email is invalid.
+[2026-12-10 09:31:25]:/www/wwwroot/mcy-shop-main/vendor/hyperf/database/src/Query/Builder.php:3062 The value of column email is invalid.
+[2026-12-10 18:37:35]:/www/wwwroot/mcy-shop-main/app/View/User/User/Security.html:76 Unknown "endif" tag.
+[2026-12-10 18:37:49]:/www/wwwroot/mcy-shop-main/app/View/User/User/Security.html:76 Unknown "endif" tag.
+[2026-12-10 18:37:54]:/www/wwwroot/mcy-shop-main/app/View/User/User/Security.html:76 Unknown "endif" tag.
+[2026-12-10 18:37:57]:/www/wwwroot/mcy-shop-main/app/View/User/User/Security.html:76 Unknown "endif" tag.
+[2026-12-10 18:39:22]:/www/wwwroot/mcy-shop-main/app/View/User/User/Security.html:76 Unknown "endif" tag.
+[2026-12-10 18:39:27]:/www/wwwroot/mcy-shop-main/app/View/User/User/Security.html:76 Unknown "endif" tag.

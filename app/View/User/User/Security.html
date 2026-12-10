@@ -1,0 +1,335 @@
+{{ include ("Common/Header.html") }}
+
+<!-- Hero -->
+<div class="bg-body-light">
+    <div class="content content-full">
+        <div class="d-flex flex-column flex-sm-row justify-content-sm-between align-items-sm-center py-2">
+            <div class="flex-grow-1">
+                <h1 class="h3 fw-bold mb-2">
+                    {{ i18n(title)|raw }}
+                </h1>
+                <h2 class="fs-base lh-base fw-medium text-muted mb-0">
+                    Security Center
+                </h2>
+            </div>
+            <nav class="flex-shrink-0 mt-3 mt-sm-0 ms-sm-3" aria-label="breadcrumb">
+                <ol class="breadcrumb breadcrumb-alt">
+                    <li class="breadcrumb-item">
+                        <a class="link-fx" href="javascript:void(0)">{{ i18n("个人中心")|raw }}</a>
+                    </li>
+                    <li class="breadcrumb-item" aria-current="page">
+                        {{ i18n(title)|raw }}
+                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+</div>
+
+
+<!-- END Hero -->
+<div class="content">
+    <div class="block block-rounded row block-security">
+        <ul class="nav nav-tabs nav-tabs-block flex-md-column col-md-4 col-xxl-1" role="tablist">
+            <li class="nav-item d-md-flex flex-md-column nowrap">
+                <button class="nav-link text-md-start active" id="user-general-tab" data-bs-toggle="tab"
+                        data-bs-target="#user-general-id" role="tab" aria-controls="user-general-id"
+                        aria-selected="true">
+                    {{ icon('icon-gerenshezhi')|raw }}
+                    <span style="color: #80b7f9;">{{ i18n("基本设置")|raw }}</span>
+                    <span class="d-none d-md-block fs-xs fw-medium opacity-75 mt-md-2">{{ i18n("设置您的基本资料")|raw }}</span>
+                </button>
+            </li>
+            {% if option.email_bind_state == 1 %}
+                <li class="nav-item d-md-flex flex-md-column nowrap">
+                    <button class="nav-link text-md-start" id="user-email-tab" data-bs-toggle="tab"
+                            data-bs-target="#user-email-id" role="tab" aria-controls="user-email-id"
+                            aria-selected="false">
+                        {{ icon('icon-mailbox_settings_yellow')|raw }}
+                        <span style="color: #a146eb;">{{ i18n("邮箱设置")|raw }}</span>
+                        <span class="d-none d-md-block fs-xs fw-medium opacity-75 mt-md-2">
+                        {{ i18n("绑定或更改你的邮箱")|raw }}
+                      </span>
+                    </button>
+                </li>
+            {% endif %}
+            <li class="nav-item d-md-flex flex-md-column nowrap">
+                <button class="nav-link text-md-start" id="user-passwd-tab" data-bs-toggle="tab"
+                        data-bs-target="#user-passwd-id" role="tab" aria-controls="user-passwd-id"
+                        aria-selected="false">
+                    {{ icon('icon-mimashezhi-xiugaimima')|raw }}
+                    <span style="color: #704dff;">{{ i18n("修改密码")|raw }}</span>
+                    <span class="d-none d-md-block fs-xs fw-medium opacity-75 mt-md-2">
+                        {{ i18n("修改你的登录密码")|raw }}
+                      </span>
+                </button>
+            </li>
+            {% if option.identity_state is not defined or option.identity_state == 1 %}
+            <li class="nav-item d-md-flex flex-md-column nowrap">
+                <button class="nav-link text-md-start" id="user-identity-tab" data-bs-toggle="tab"
+                        data-bs-target="#user-identity-id" role="tab" aria-controls="user-identity-id"
+                        aria-selected="false">
+                    {{ icon('icon-lanVrenzheng')|raw }}
+                    <span style="color: #4ca394;">{{ i18n("兑现信息")|raw }}</span>
+                    <span class="d-none d-md-block fs-xs fw-medium opacity-75 mt-md-2">
+                        {{ i18n("绑定支付宝或 USDT")|raw }}
+                      </span>
+                </button>
+            </li>
+            {% endif %}
+        </ul>
+        <div class="tab-content col-md-8 col-xxl-10">
+            <div class="block-content tab-pane active" id="user-general-id" role="tabpanel"
+                 aria-labelledby="user-general-tab" tabindex="0">
+                <form class="general-form">
+                    <div class="row push">
+                        <div class="col-lg-8 col-xl-5">
+                            <div class="mb-4">
+                                <label class="form-label">{{ i18n("头像")|raw }}</label>
+                                <div class="mb-4">
+                                    <input type="file" class="avatar-file" style="display: none;">
+                                    <input type="text" class="avatar-input" name="avatar" style="display: none;"
+                                           value="{{ user.avatar }}">
+                                    <img onclick="document.getElementsByClassName('avatar-file')[0].click()"
+                                         class="image-avatar" src="{{ user.avatar }}">
+                                </div>
+                            </div>
+
+                            {{ hook(env(), point("USER_SECURITY_GENERAL_FORM"))|raw }}
+
+                            <div class="mb-4">
+                                <button type="button" class="btn btn-alt-primary general-save-btn">
+                                    {{ i18n("保存资料")|raw }}
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            {% if option.email_bind_state == 1 %}
+                <div class="block-content tab-pane" id="user-email-id" role="tabpanel" aria-labelledby="user-email-tab"
+                     tabindex="0">
+                    <form class="email-form">
+                        <div class="row push">
+                            <div class="col-lg-8 col-xl-3">
+                                {% if user.email != "" %}
+                                    <div class="form-floating mb-4">
+                                        <input type="text" class="form-control" disabled id="current-email"
+                                               value="{{ user.email }}">
+                                        <label class="form-label" for="current-email">{{ i18n("当前邮箱")|raw }}</label>
+                                    </div>
+
+
+                                    <div class="row mb-4">
+                                        <div class="col-sm-8 col-8">
+                                            <div class="form-floating">
+                                                <input type="text" class="form-control" id="current-email-code"
+                                                       name="current_email_code" placeholder="{{ i18n("邮箱验证码")|raw }}">
+                                                <label class="form-label" for="current-email-code">{{ i18n("邮箱验证码")|raw }}</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4 col-4">
+                                            <button type="button" class="w-100 btn btn-outline-primary py-3 send-current-email-code">
+                                                {{ i18n("获取验证码")|raw }}
+                                            </button>
+                                        </div>
+                                    </div>
+
+
+                                {% endif %}
+
+                                <div class="form-floating mb-4">
+                                    <input type="email" class="form-control" id="email" name="email" placeholder="{{ i18n("新邮箱")|raw }}">
+                                    <label class="form-label" for="email">{{ i18n("新邮箱")|raw }}</label>
+                                </div>
+
+                                <div class="row mb-4">
+                                    <div class="col-sm-8 col-8">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="new-email-code"
+                                                   name="new_email_code" placeholder="{{ i18n("新邮箱验证码")|raw }}">
+                                            <label class="form-label" for="new-email-code">{{ i18n("新邮箱验证码")|raw }}</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-4 col-4">
+                                        <button type="button" class="w-100 btn btn-outline-primary py-3 send-new-email-code">
+                                            {{ i18n("获取验证码")|raw }}
+                                        </button>
+                                    </div>
+                                </div>
+
+
+                                <div class="mb-4">
+                                    <button type="button" class="btn py-3 w-100 btn-alt-primary email-save-btn">
+                                        {{ i18n("确认修改")|raw }}
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            {% endif %}
+            <div class="block-content tab-pane" id="user-passwd-id" role="tabpanel" aria-labelledby="user-passwd-tab"
+                 tabindex="0">
+                <form class="passwd-form">
+                    <div class="row push">
+
+                        <div class="mb-4 alert alert-primary alert-dismissible" role="alert">
+                            <h3 class="alert-heading h4 my-2">{{ i18n("安全提示")|raw }}</h3>
+                            <p class="mb-0">
+                                {{ i18n("登录密码应为字母、数字、特殊符号(~!@#$%^&*()_.)，两种及以上组合，8-26位字符串。")|raw }}
+                            </p>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+
+                        <div class="col-lg-8 col-xl-3">
+
+                            <div class="form-floating mb-4">
+                                <input type="password" class="form-control" id="current-password" name="current_password" placeholder="{{ i18n("旧密码")|raw }}">
+                                <label class="form-label" for="current-password">{{ i18n("旧密码")|raw }}</label>
+                            </div>
+
+                            <div class="form-floating mb-4">
+                                <input type="password" class="form-control" id="new-password" name="new_password" placeholder="{{ i18n("请输入新密码")|raw }}">
+                                <label class="form-label" for="new-password">{{ i18n("新密码")|raw }}</label>
+                            </div>
+
+
+                            <div class="form-floating mb-4">
+                                <input type="password" class="form-control" id="re-password" name="re_new_password" placeholder="{{ i18n("请再次输入新密码")|raw }}">
+                                <label class="form-label" for="re-password">{{ i18n("确认新密码")|raw }}</label>
+                            </div>
+
+
+                            <div class="mb-4">
+                                <button type="button" class="btn w-100 py-3 btn-alt-primary passwd-save-btn">
+                                    {{ i18n("确认修改")|raw }}
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            {% if option.identity_state is not defined or option.identity_state == 1 %}
+            <div class="block-content tab-pane" id="user-identity-id" role="tabpanel"
+                 aria-labelledby="user-identity-tab"
+                 tabindex="0">
+                <style>
+                    .cashout-wrap { max-width: 460px; }
+                    .cashout-card, .cashout-form {
+                        background: #fff;
+                        border: 1px solid #eef0f4;
+                        border-radius: 14px;
+                        padding: 14px;
+                        margin-bottom: 10px;
+                    }
+                    .cashout-card {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 12px;
+                    }
+                    .cashout-method { font-size: 14px; font-weight: 650; color: #1d2939; }
+                    .cashout-sub { margin-top: 4px; font-size: 12px; color: #98a2b3; word-break: break-all; }
+                    .cashout-remove {
+                        border: none;
+                        background: #f4f5f7;
+                        color: #667085;
+                        height: 30px;
+                        padding: 0 12px;
+                        border-radius: 8px;
+                        font-size: 12px;
+                    }
+                    .cashout-form .form-control, .cashout-form .form-select {
+                        border: 1px solid #e7e9ef;
+                        border-radius: 10px;
+                        background: #f7f8fb;
+                        min-height: 44px;
+                    }
+                    .cashout-form label { font-size: 12px; color: #667085; margin-bottom: 6px; }
+                    .cashout-save {
+                        width: 100%;
+                        height: 42px;
+                        border: none;
+                        border-radius: 12px;
+                        background: #eef3fb;
+                        color: #3d5a80;
+                        font-size: 14px;
+                    }
+                    .cashout-tip { font-size: 12px; color: #98a2b3; margin: 0 0 10px; }
+                </style>
+                <div class="cashout-wrap">
+                    <p class="cashout-tip">可同时绑定支付宝和 USDT，每种方式保留一条。</p>
+                    {% for row in userIdentities %}
+                        <div class="cashout-card">
+                            <div>
+                                <div class="cashout-method">{{ row.type == 1 ? "USDT · TRC20" : (row.type == 0 ? "支付宝" : "历史证件") }}</div>
+                                <div class="cashout-sub">
+                                    {{ row.type == 1 ? "地址" : (row.type == 0 ? "姓名 " ~ row.name ~ " · 账号" : row.name) }}
+                                    {{ row.id_card }}
+                                </div>
+                            </div>
+                            <button type="button" class="cashout-remove" data-id="{{ row.id }}">解除</button>
+                        </div>
+                    {% endfor %}
+
+                    {% if not hasAlipay or not hasUsdt %}
+                    <form class="identity-form cashout-form">
+                        <div class="mb-3">
+                            <label for="card-type">兑现方式</label>
+                            <select class="form-select" id="card-type" name="type">
+                                {% if not hasAlipay %}<option value="0">支付宝</option>{% endif %}
+                                {% if not hasUsdt %}<option value="1">USDT</option>{% endif %}
+                            </select>
+                        </div>
+                        <div class="mb-3 cashout-name-box">
+                            <label for="real-name" class="cashout-name-label">{{ hasAlipay ? "网络协议" : "姓名" }}</label>
+                            <input type="text" class="form-control" id="real-name" name="name" value="{{ hasAlipay ? "TRC20" : "" }}" placeholder="{{ hasAlipay ? "TRC20" : "请输入姓名" }}" {{ hasAlipay ? "readonly" : "" }}>
+                        </div>
+                        <div class="mb-3">
+                            <label for="id-card" class="cashout-account-label">{{ hasAlipay ? "地址" : "支付宝账号" }}</label>
+                            <input type="text" class="form-control" id="id-card" name="id_card" placeholder="{{ hasAlipay ? "请输入 TRC20 地址" : "请输入支付宝账号" }}">
+                        </div>
+                        <button type="button" class="cashout-save identity-save-btn">保存兑现信息</button>
+                    </form>
+                    <script>
+                        (function () {
+                            function syncCashoutFields() {
+                                var type = String(document.getElementById("card-type").value || "0");
+                                var nameLabel = document.querySelector(".cashout-name-label");
+                                var accountLabel = document.querySelector(".cashout-account-label");
+                                var nameInput = document.getElementById("real-name");
+                                var accountInput = document.getElementById("id-card");
+                                if (type === "1") {
+                                    nameLabel.textContent = "网络协议";
+                                    nameInput.value = "TRC20";
+                                    nameInput.readOnly = true;
+                                    accountLabel.textContent = "地址";
+                                    accountInput.placeholder = "请输入 TRC20 地址";
+                                } else {
+                                    nameLabel.textContent = "姓名";
+                                    nameInput.readOnly = false;
+                                    if (nameInput.value === "TRC20") nameInput.value = "";
+                                    nameInput.placeholder = "请输入姓名";
+                                    accountLabel.textContent = "支付宝账号";
+                                    accountInput.placeholder = "请输入支付宝账号";
+                                }
+                            }
+                            var select = document.getElementById("card-type");
+                            if (select) {
+                                select.addEventListener("change", syncCashoutFields);
+                                syncCashoutFields();
+                            }
+                        })();
+                    </script>
+                    {% endif %}
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+
+{{ ready("/assets/user/controller/user/security.js")|raw }}
+{{ include ("Common/Footer.html") }}

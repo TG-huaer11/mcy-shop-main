@@ -1,0 +1,58 @@
+</main>
+
+<footer id="page-footer" class="tgks-footer">
+    <div class="tgks-footer-inner">
+        <div>
+            <a href="/">{{ i18n(site.title)|raw }}</a> &copy; <span data-toggle="year-copy"></span>
+        </div>
+        {% if site.icp != "" %}
+            <div><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">{{ site.icp|raw }}</a></div>
+        {% endif %}
+    </div>
+</footer>
+</div><!-- /#page-container -->
+
+{{ js([
+    "/assets/common/js/base.js",
+    "/assets/user/js/index.js"
+] , [
+    "/assets/common/js/jquery.min.js",
+    "/assets/common/js/toastr.min.js",
+    "/assets/common/js/language.js",
+    "/assets/common/js/util/dict.js",
+    "/assets/common/js/util.js",
+    "/assets/common/js/layer/layer.js",
+    "/assets/common/js/jquery.pjax.min.js",
+    "/assets/common/js/format.js",
+    "/assets/common/js/message.js",
+    "/assets/common/js/component.js",
+    "/assets/common/js/layui/layui.js",
+    "/assets/common/js/jquery.treegrid.min.js",
+    "/assets/common/js/jquery.qrcode.min.js",
+    "/assets/common/js/table/bootstrap-table.min.js",
+    "/assets/common/js/table/bootstrap-table-treegrid.min.js",
+    "/assets/common/js/component/form.js",
+    "/assets/common/js/component/search.js",
+    "/assets/common/js/component/xm-select.js",
+    "/assets/common/js/component/tree.select.js",
+    "/assets/common/js/component/authtree.js",
+    "/assets/common/js/component/table.js",
+    "/assets/common/js/component/select2.min.js",
+    "/assets/common/js/cache.js",
+    "/assets/common/js/editor/editor.js",
+    "/assets/common/js/editor/code/code.js",
+    "/assets/common/js/component/decimal.js",
+    "/assets/common/js/broadcast.js",
+    "/assets/common/js/service/treasure.js",
+    "/assets/user/js/oneui.app.min.js",
+    "/assets/user/js/widget.js",
+    "/assets/user/js/visitor.js",
+    "/assets/user/js/pay.js",
+    "/assets/user/js/util/dict.js",
+    "/assets/user/controller/index/global.js",
+    "/assets/common/fonts/base/iconfont.js",
+])|raw }}
+
+{{ hook(env() , point("INDEX_FOOTER") , 1)|raw }}
+</body>
+</html>

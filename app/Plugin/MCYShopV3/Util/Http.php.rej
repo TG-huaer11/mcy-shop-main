@@ -1,0 +1,11 @@
+--- app/Plugin/MCYShopV3/Util/Http.php
++++ app/Plugin/MCYShopV3/Util/Http.php
+@@ -29,7 +29,7 @@ class Http
+         try {
+             $plugin->log("准备调用API：{$url}，APPID：{$appId}，KEY：{$appKey}，请求数据如下：");
+             $plugin->log($data);
+-            $response = \Kernel\Util\Http::make()->post($url, ["form_params" => $data, "timeout" => 10]);
++            $response = \Kernel\Util\Http::make()->post($url, ["form_params" => $data, "timeout" => 60]);
+             $contents = $response->getBody()->getContents();
+             $plugin->log("请求结束，API接口返回数据：{$contents}");
+             $result = (array)json_decode((string)$contents, true);
