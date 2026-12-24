@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>花儿 · 聚合管理入口</title>
+  <style>
+    :root {
+      --bg: #fdf8f6;
+      --card: #ffffff;
+      --border: #f3e8e4;
+      --text: #3f2a2a;
+      --text-muted: #8b6f6f;
+      --pink: #f472b6;
+      --pink-soft: #fce7f3;
+      --pink-hover: #ec4899;
+      --green: #34d399;
+      --green-soft: #d1fae5;
+      --green-hover: #10b981;
+      --rose: #fb7185;
+      --shadow: 0 4px 20px rgba(244, 114, 182, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(252, 231, 243, 0.6) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(209, 250, 229, 0.5) 0%, transparent 40%);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    header .flower {
+      font-size: 2.4rem;
+      margin-bottom: 8px;
+    }
+
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: #9d174d;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 28px rgba(244, 114, 182, 0.12);
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #9d174d;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .url-group {
+      margin-bottom: 16px;
+    }
+
+    .url-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .url-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #fdf2f8;
+      border: 1px solid #fbcfe8;
+      border-radius: 10px;
+      padding: 8px 12px;
+    }
+
+    .url-text {
+      flex: 1;
+      font-size: 0.82rem;
+      color: #831843;
+      word-break: break-all;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .copy-btn {
+      flex-shrink: 0;
+      background: var(--pink);
+      color: white;
+      border: none;
+      border-radius: 7px;
+      padding: 5px 12px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .copy-btn:hover {
+      background: var(--pink-hover);
+    }
+
+    .copy-btn.copied {
+      background: var(--green);
+    }
+
+    .btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-decoration: none;
+      color: #fff;
+      transition: background 0.15s, transform 0.1s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-admin {
+      background: var(--rose);
+    }
+    .btn-admin:hover {
+      background: #e11d48;
+    }
+
+    .btn-front {
+      background: var(--green);
+    }
+    .btn-front:hover {
+      background: var(--green-hover);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+    }
+
+    .hint {
+      margin-top: 40px;
+      padding: 16px 20px;
+      background: #fff1f2;
+      border: 1px dashed #fda4af;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      color: #9f1239;
+    }
+
+    .hint code {
+      background: #ffe4e6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #831843;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s;
+      z-index: 100;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="flower">🌸🌺🌼</div>
+      <h1>花儿 · 聚合管理入口</h1>
+      <p>快速跳转前台 / 后台 · 一键复制链接 · 单页源码直接修改</p>
+    </header>
+
+    <div class="grid">
+
+      <!-- ========== 卡片 1 ========== -->
+      <div class="card">
+        <div class="card-title">🌸 花儿</div>
+        <div class="card-desc">huaer.shop 主站点</div>
+
+        <div class="url-group">
+          <div class="url-label">花儿商城</div>
+          <div class="url-row">
+            <div class="url-text" id="url-1-front">https://huaer.shop</div>
+            <button class="copy-btn" onclick="copyUrl('url-1-front', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="url-group">
+          <div class="url-label">后台管理</div>
+          <div class="url-row">
+            <div class="url-text" id="url-1-admin">https://huaer.shop/admin</div>
+            <button class="copy-btn" onclick="copyUrl('url-1-admin', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn btn-front" href="https://huaer.shop" target="_blank">进入前台</a>
+          <a class="btn btn-admin" href="https://huaer.shop/admin" target="_blank">进入后台</a>
+        </div>
+      </div>
+
+      <!-- ========== 卡片 2 ========== -->
+      <div class="card">
+        <div class="card-title">🌺 2TRX能量机器人</div>
+        <div class="card-desc">机器人相关系统</div>
+
+        <div class="url-group">
+          <div class="url-label">前台入口</div>
+          <div class="url-row">
+            <div class="url-text" id="url-2-front">https://huaer.shop/nl</div>
+            <button class="copy-btn" onclick="copyUrl('url-2-front', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="url-group">
+          <div class="url-label">后台管理</div>
+          <div class="url-row">
+            <div class="url-text" id="url-2-admin">https://huaer.shop/nl/admin</div>
+            <button class="copy-btn" onclick="copyUrl('url-2-admin', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn btn-front" href="https://huaer.shop/nl" target="_blank">进入前台</a>
+          <a class="btn btn-admin" href="https://huaer.shop/nl/admin/" target="_blank">进入后台</a>
+        </div>
+      </div>
+
+      <!-- ========== 卡片 3 ========== -->
+      <div class="card">
+        <div class="card-title">🌼 卡密兑换</div>
+        <div class="card-desc">发卡网卡密兑换</div>
+
+        <div class="url-group">
+          <div class="url-label">前台入口</div>
+          <div class="url-row">
+            <div class="url-text" id="url-3-front">https://huaer.shop/km</div>
+            <button class="copy-btn" onclick="copyUrl('url-3-front', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="url-group">
+          <div class="url-label">后台管理</div>
+          <div class="url-row">
+            <div class="url-text" id="url-3-admin">https://huaer.shop/km/admin</div>
+            <button class="copy-btn" onclick="copyUrl('url-3-admin', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn btn-front" href="https://huaer.shop/km" target="_blank">进入前台</a>
+          <a class="btn btn-admin" href="https://huaer.shop/km/admin" target="_blank">进入后台</a>
+        </div>
+      </div>
+
+      <!-- ========== 卡片 4 ========== -->
+      <div class="card">
+        <div class="card-title">🌷 TG · X教程</div>
+        <div class="card-desc">登录步骤</div>
+
+        <div class="url-group">
+          <div class="url-label">前台入口</div>
+          <div class="url-row">
+            <div class="url-text" id="url-4-front">https://huaer.shop/jc</div>
+            <button class="copy-btn" onclick="copyUrl('url-4-front', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="url-group">
+          <div class="url-label">后台管理</div>
+          <div class="url-row">
+            <div class="url-text" id="url-4-admin">https://</div>
+            <button class="copy-btn" onclick="copyUrl('url-4-admin', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn btn-front" href="https://huaer.shop/jc" target="_blank">进入前台</a>
+          <a class="btn btn-admin" href="https://" target="_blank">进入后台</a>
+        </div>
+      </div>
+
+      <!-- ========== 卡片 5 ========== -->
+      <div class="card">
+        <div class="card-title">🌻 图片管理系统</div>
+        <div class="card-desc">网站图片使用存储</div>
+
+        <div class="url-group">
+          <div class="url-label">前台入口</div>
+          <div class="url-row">
+            <div class="url-text" id="url-5-front">https://huaer.shop/img</div>
+            <button class="copy-btn" onclick="copyUrl('url-5-front', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="url-group">
+          <div class="url-label">后台管理</div>
+          <div class="url-row">
+            <div class="url-text" id="url-5-admin">https://example5.com/admin</div>
+            <button class="copy-btn" onclick="copyUrl('url-5-admin', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn btn-front" href="https://huaer.shop/img" target="_blank">进入前台</a>
+          <a class="btn btn-admin" href="https://example5.com/admin" target="_blank">进入后台</a>
+        </div>
+      </div>
+
+      <!-- ========== 卡片 6 ========== -->
+      <div class="card">
+        <div class="card-title">🌹 价格表</div>
+        <div class="card-desc">发卡网供货</div>
+
+        <div class="url-group">
+          <div class="url-label">前台入口</div>
+          <div class="url-row">
+            <div class="url-text" id="url-6-front">https://huaer.shop/price.html</div>
+            <button class="copy-btn" onclick="copyUrl('url-6-front', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="url-group">
+          <div class="url-label">后台管理</div>
+          <div class="url-row">
+            <div class="url-text" id="url-6-admin">https://huaer.shop/price.html</div>
+            <button class="copy-btn" onclick="copyUrl('url-6-admin', this)">复制</button>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn btn-front" href="https://huaer.shop/price.html" target="_blank">进入前台</a>
+          <a class="btn btn-admin" href="https://huaer.shop/price.htmln" target="_blank">进入后台</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hint">
+      <strong>🌸 花儿</strong><br>
+      花有重开日，人无再少年 加油！<br>
+    </div>
+
+    <footer>
+      花儿聚合入口 · 浅色主题 · 单页源码 · 共 6 个区块
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">已复制到剪贴板</div>
+
+  <script>
+    function copyUrl(id, btn) {
+      const text = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const original = btn.innerText;
+        btn.innerText = "已复制";
+        btn.classList.add("copied");
+        
+        const toast = document.getElementById("toast");
+        toast.classList.add("show");
+        
+        setTimeout(() => {
+          btn.innerText = original;
+          btn.classList.remove("copied");
+          toast.classList.remove("show");
+        }, 1600);
+      }).catch(err => {
+        alert("复制失败，请手动复制");
+      });
+    }
+  </script>
+</body>
+</html>

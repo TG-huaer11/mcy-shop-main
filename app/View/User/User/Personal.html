@@ -1,0 +1,176 @@
+{{ include ("Common/Header.html") }}
+
+<style>
+    .pc-avatar { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; cursor: pointer; border: 2px solid #e7e9ef; }
+    .pc-level { display: flex; align-items: center; justify-content: flex-end; gap: 6px; flex-wrap: nowrap; white-space: nowrap; }
+    .pc-level .table-item { margin: 0; }
+    .pc-level a { font-size: 12px; white-space: nowrap; }
+    .pc-block { background: #fff; border: 1px solid #eef0f4; border-radius: 14px; padding: 14px; margin-top: 12px; }
+    .pc-block h3 { font-size: 14px; font-weight: 650; margin: 0 0 10px; }
+    .pc-block .form-control { border-radius: 10px; background: #f7f8fb; min-height: 42px; }
+    .pc-invite { width: 100%; }
+    @media (min-width: 768px) { .pc-invite { max-width: 520px; } }
+</style>
+
+<div class="bg-body-light">
+    <div class="content content-full">
+        <div class="d-flex flex-column flex-sm-row justify-content-sm-between align-items-sm-center py-2">
+            <div class="flex-grow-1">
+                <h1 class="h3 fw-bold mb-2">{{ i18n(title)|raw }}</h1>
+                <h2 class="fs-base lh-base fw-medium text-muted mb-0">{{ i18n("您的资料")|raw }}</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="content">
+    <div class="block block-rounded">
+        <div class="block-content">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6 col-xl-5 py-4">
+                    <div class="text-center mb-4">
+                        <form class="general-form">
+                            <input type="file" class="avatar-file" style="display:none;">
+                            <input type="text" class="avatar-input" name="avatar" style="display:none;" value="{{ user.avatar }}">
+                            <img onclick="document.getElementsByClassName('avatar-file')[0].click()" class="image-avatar pc-avatar" src="{{ user.avatar }}" alt="">
+                            <p class="mt-2 mb-0 text-muted fs-sm">点击头像更换</p>
+                        </form>
+                        <h1 class="h4 mt-3 mb-1 text-primary">{{ user.username }}</h1>
+                    </div>
+
+                    <ul class="list-group push">
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("当前等级")|raw }}
+                            <span class="pc-level">
+                                <span class="table-item table-item-cate" style="background-color:#dcfcff!important;">
+                                    <img src="{{ user.level.icon }}" class="table-item-icon">
+                                    <span class="table-item-name">{{ i18n(user.level.name)|raw }}</span>
+                                </span>
+                                <a class="text-primary" href="/user/level">{{ i18n("所有等级")|raw }}</a>
+                            </span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("等级权益")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill">{{ user.level.privilege_content|raw }}</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("邮箱")|raw }}
+                            <span class="fs-sm d-inline-block py-1 px-3 rounded-pill">{{ user.email ?: "未绑定" }}</span>
+                        </li>
+                    </ul>
+
+                    {% if option.email_bind_state == 1 %}
+                    <div class="pc-block">
+                        <h3>更换邮箱</h3>
+                        <form class="email-form">
+                            {% if user.email != "" %}
+                            <div class="row mb-2 g-2">
+                                <div class="col-8">
+                                    <input type="text" class="form-control" name="current_email_code" placeholder="当前邮箱验证码">
+                                </div>
+                                <div class="col-4">
+                                    <button type="button" class="w-100 btn btn-outline-primary send-current-email-code">获取</button>
+                                </div>
+                            </div>
+                            {% endif %}
+                            <input type="email" class="form-control mb-2" name="email" placeholder="新邮箱">
+                            <div class="row mb-2 g-2">
+                                <div class="col-8">
+                                    <input type="text" class="form-control" name="new_email_code" placeholder="新邮箱验证码">
+                                </div>
+                                <div class="col-4">
+                                    <button type="button" class="w-100 btn btn-outline-primary send-new-email-code">获取</button>
+                                </div>
+                            </div>
+                            <button type="button" class="btn w-100 btn-alt-primary email-save-btn">确认修改</button>
+                        </form>
+                    </div>
+                    {% endif %}
+
+                    <div class="pc-block">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h3 class="mb-0">修改密码</h3>
+                            <button type="button" class="btn btn-sm btn-alt-primary" id="pc-passwd-toggle">修改</button>
+                        </div>
+                        <form class="passwd-form" id="pc-passwd-form" style="display:none;margin-top:12px;">
+                            <input type="password" class="form-control mb-2" name="current_password" placeholder="旧密码">
+                            <input type="password" class="form-control mb-2" name="new_password" placeholder="新密码">
+                            <input type="password" class="form-control mb-2" name="re_new_password" placeholder="确认新密码">
+                            <button type="button" class="btn w-100 btn-alt-primary passwd-save-btn">确认修改</button>
+                        </form>
+                    </div>
+
+                    <ul class="list-group push mt-3">
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("API-ID")|raw }}
+                            <span class="fs-sm d-inline-block py-1 px-3 rounded-pill bg-primary text-white">{{ user.id }}</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("API密钥")|raw }}
+                            <span class="fs-sm d-inline-block py-1 px-3 rounded-pill bg-primary text-white">{{ user.app_key }}</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("积分")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill bg-success-light text-success">{{ user.integral }}</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("商家权限")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill">{{ (user.group and user.group.is_merchant == 1 ? '<i class="fa fa-check fa-fw text-success"></i>' : '<a class="text-primary" href="/user/merchant/open">'~ i18n('去升级') ~'</a>')|raw }}</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("供货权限")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill">{{ (user.group and user.group.is_supplier == 1 ? '<i class="fa fa-check fa-fw text-success"></i>' : '<a class="text-primary" href="/user/merchant/open">'~ i18n('去升级') ~'</a>')|raw }}</span>
+                        </li>
+                        {% if user.group and user.group.is_supplier == 1 %}
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("供货码")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill bg-success-light text-success">{{ user.api_code }}</span>
+                        </li>
+                        {% endif %}
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("累计消费")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill text-gray-dark">{{ ccy() ~ lifetime.total_consumption_amount }}</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("累计充值")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill text-gray-dark">{{ ccy() ~ lifetime.total_recharge_amount }}</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("累计推广人数")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill text-gray-dark">{{ lifetime.total_referral_count }}</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("累计获利")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill text-gray-dark">{{ ccy() ~ lifetime.total_profit_amount }}</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center fw-medium">
+                            {{ i18n("累计提现")|raw }}
+                            <span class="fs-sm fw-semibold d-inline-block py-1 px-3 rounded-pill text-gray-dark">{{ ccy() ~ lifetime.total_withdraw_amount }}</span>
+                        </li>
+                    </ul>
+
+                    <div class="pc-block">
+                        <h3>推广返利</h3>
+                        <p class="text-muted fs-sm mb-2">通过推广链接注册的用户或游客，产生消费都会给你返佣。</p>
+                        <div class="input-group pc-invite mb-3">
+                            <input type="text" class="form-control invite-url" disabled value="{{ inviteUrl }}">
+                            <button type="button" class="btn btn-primary copy-invite-url">复制</button>
+                        </div>
+                        <table id="user-inviter-table"></table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{{ ready("/assets/user/controller/user/security.js")|raw }}
+{{ ready("/assets/user/controller/user/inviter.js")|raw }}
+<script>
+document.getElementById('pc-passwd-toggle').addEventListener('click', function () {
+    var form = document.getElementById('pc-passwd-form');
+    form.style.display = form.style.display === 'none' ? 'block' : 'none';
+    this.textContent = form.style.display === 'none' ? '修改' : '收起';
+});
+</script>
+{{ include ("Common/Footer.html") }}
